@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UPGRADE MY ENGLISH</title>
+<meta name="claude:search" content="Website belajar bahasa Inggris untuk memahami 16 tenses dengan penjelasan bahasa Indonesia yang santai, rumus berwarna, contoh kalimat, dan kesalahan umum. Siswa berlatih lewat soal pilihan ganda, isian, dan temukan kesalahan, lalu mencoba simulasi Structure & Written Expression TOEFL ITP dengan timer. Tampilan cerah berwarna kuning dan ungu, ramah HP, ada mode gelap dan progress belajar. Mirip modul grammar interaktif atau buku latihan tenses digital.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{var t=localStorage.getItem('ume_tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#beranda" aria-label="UPGRADE MY ENGLISH, ke beranda"><b>U</b><span>UPGRADE<br>MY ENGLISH</span></a>
+    <nav class="links" aria-label="Menu utama">
+      <a href="#beranda" data-nav="beranda">Beranda</a>
+      <a href="#tenses" data-nav="tenses">Daftar Tenses</a>
+      <a href="#latihan" data-nav="latihan">Latihan</a>
+      <a href="#toefl" data-nav="toefl">TOEFL Corner</a>
+    </nav>
+    <div class="search" role="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="cari" type="search" placeholder="Cari tense, misalnya: perfect, since" autocomplete="off" aria-label="Cari tense">
+      <div id="hasil" class="hasil" role="listbox"></div>
+    </div>
+    <a class="prog" href="#tenses" title="Tense yang sudah dipelajari"><span id="progTxt">0/16</span><span class="bar"><i id="progBar"></i></span></a>
+    <button id="tema" class="iconbtn" type="button" aria-label="Ganti mode gelap / terang">
+      <svg class="moon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 14.4A8.5 8.5 0 0 1 9.6 3.5a8.5 8.5 0 1 0 10.9 10.9Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <!-- ================= BERANDA (statis) ================= -->
+  <div id="v-beranda">
+    <section class="hero band">
+      <div class="wrap">
+        <div>
+          <h1>UPGRADE MY ENGLISH</h1>
+          <p class="lead">Halo! Di sini kamu belajar 16 tenses bahasa Inggris pelan-pelan, dengan bahasa yang gampang dimengerti. Setiap tense ada rumusnya, contoh sehari-hari, kesalahan yang sering terjadi, dan latihan soal. Kalau sudah siap, coba juga simulasi soal TOEFL.</p>
+          <div class="acts">
+            <a class="btn big" href="#tenses">Mulai Belajar</a>
+            <a class="btn ghost big" href="#latihan">Langsung Latihan</a>
+          </div>
+        </div>
+        <svg class="tl" viewBox="0 0 520 380" role="img" aria-label="Garis waktu: Past (I studied), Now (I study), Future (I will study), dan Past Future (I would study) yang melihat ke depan dari masa lalu">
+          <ellipse cx="262" cy="338" rx="236" ry="16" fill="#000" opacity=".08"/>
+          <path class="ln" d="M96 272 C 120 110, 250 70, 300 140" fill="none" stroke-width="3" stroke-dasharray="8 8" stroke-linecap="round"/>
+          <path class="ink" d="M302 146 l-14 -6 l12 -9 z"/>
+          <rect class="bub" x="122" y="22" width="186" height="50" rx="16"/>
+          <text class="bt" x="215" y="53" text-anchor="middle">I would study.</text>
+          <text class="lb" x="215" y="94" text-anchor="middle">Past Future</text>
+          <line class="ln" x1="28" y1="290" x2="480" y2="290" stroke-width="7" stroke-linecap="round"/>
+          <path class="ink" d="M478 276 L506 290 L478 304 Z"/>
+          <circle cx="96" cy="290" r="14" fill="var(--card)" stroke="var(--sun-ink)" stroke-width="5"/>
+          <circle cx="262" cy="290" r="14" fill="var(--brand)" stroke="var(--sun-ink)" stroke-width="5"/>
+          <circle cx="428" cy="290" r="14" fill="var(--card)" stroke="var(--sun-ink)" stroke-width="5"/>
+          <text class="lb" x="96" y="330" text-anchor="middle">Past</text>
+          <text class="lb" x="262" y="330" text-anchor="middle">Now</text>
+          <text class="lb" x="428" y="330" text-anchor="middle">Future</text>
+          <rect class="bub" x="18" y="196" width="140" height="46" rx="15"/>
+          <path class="bub" d="M84 241 l12 18 l10 -18"/>
+          <rect x="86" y="238" width="22" height="6" fill="var(--card)"/>
+          <text class="bt" x="88" y="225" text-anchor="middle">I studied.</text>
+          <rect class="bub" x="364" y="196" width="146" height="46" rx="15"/>
+          <path class="bub" d="M416 241 l12 18 l10 -18"/>
+          <rect x="418" y="238" width="22" height="6" fill="var(--card)"/>
+          <text class="bt" x="437" y="225" text-anchor="middle">I will study.</text>
+          <rect class="bub" x="300" y="118" width="110" height="44" rx="15"/>
+          <path class="bub" d="M304 150 l-20 14 l26 -4"/>
+          <rect x="300" y="148" width="14" height="12" fill="var(--card)"/>
+          <text class="bt" x="355" y="146" text-anchor="middle">I study.</text>
+          <g>
+            <rect x="248" y="238" width="11" height="46" rx="5" fill="#2b2a44"/>
+            <rect x="265" y="238" width="11" height="46" rx="5" fill="#2b2a44"/>
+            <path d="M238 246 q0 -54 24 -56 q24 2 24 56 z" fill="#5a46e0"/>
+            <path d="M262 190 q24 2 24 56 h-12 q0 -40 -12 -56z" fill="#000" opacity=".15"/>
+            <circle cx="262" cy="166" r="23" fill="#f0bf95"/>
+            <path d="M239 164 q2 -28 25 -27 q22 1 22 25 q-12 -12 -30 -8 q-10 2 -17 10z" fill="#2b2a44"/>
+            <circle cx="254" cy="170" r="2.6" fill="#2b2a44"/><circle cx="271" cy="170" r="2.6" fill="#2b2a44"/>
+            <path d="M255 180 q7 6 14 0" fill="none" stroke="#2b2a44" stroke-width="2.4" stroke-linecap="round"/>
+            <rect x="242" y="208" width="40" height="30" rx="4" fill="#ffffff" stroke="#2b2a44" stroke-width="2.5"/>
+            <line x1="262" y1="208" x2="262" y2="238" stroke="#2b2a44" stroke-width="2.5"/>
+            <path d="M247 216 h10 M247 223 h10 M267 216 h10 M267 223 h10" stroke="#5a46e0" stroke-width="2" stroke-linecap="round"/>
+            <circle cx="244" cy="230" r="6" fill="#f0bf95"/><circle cx="280" cy="230" r="6" fill="#f0bf95"/>
+            <rect x="244" y="282" width="17" height="7" rx="3" fill="#2b2a44"/><rect x="263" y="282" width="17" height="7" rx="3" fill="#2b2a44"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>Cara memakai website ini</h2>
+        <p class="muted">Empat langkah sederhana. Ulangi setiap kali kamu belajar tense baru.</p>
+        <ol class="steps">
+          <li><b>1</b><h3>Pilih satu tense</h3><p>Buka Daftar Tenses. Mulailah dari Simple Present, lalu ikuti urutannya.</p></li>
+          <li><b>2</b><h3>Pahami rumusnya</h3><p>Baca pengertian, rumus berwarna, dan contoh kalimatnya. Perhatikan juga kesalahan yang sering terjadi.</p></li>
+          <li><b>3</b><h3>Kerjakan latihan singkat</h3><p>Ada 5 soal di akhir setiap materi. Kalau benar minimal 3, tense itu otomatis ditandai sudah dipelajari.</p></li>
+          <li><b>4</b><h3>Uji kemampuanmu</h3><p>Kerjakan Latihan campuran, lalu coba simulasi TOEFL dengan timer di TOEFL Corner.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="band" style="background:var(--soft)">
+      <div class="wrap split">
+        <div>
+          <h2>Kenali kode warnanya</h2>
+          <p class="muted">Warna yang sama dipakai di semua halaman, jadi kamu cepat mengenali jenis kalimatnya.</p>
+          <div class="legend">
+            <div class="pos"><span class="sym">+</span><div><b>Kalimat positif</b><br><span class="muted">She studies English.</span></div></div>
+            <div class="neg"><span class="sym">–</span><div><b>Kalimat negatif</b><br><span class="muted">She does not study English.</span></div></div>
+            <div class="ask"><span class="sym">?</span><div><b>Kalimat tanya</b><br><span class="muted">Does she study English?</span></div></div>
+          </div>
+        </div>
+        <div>
+          <h2>Kamus mini</h2>
+          <p class="muted">Singkatan yang akan sering kamu lihat di rumus.</p>
+          <dl class="kamus">
+            <dt>S</dt><dd>Subjek, yaitu pelaku (I, you, she, my mother).</dd>
+            <dt>V1</dt><dd>Kata kerja bentuk 1: go, eat, study.</dd>
+            <dt>V2</dt><dd>Kata kerja bentuk 2 (lampau): went, ate, studied.</dd>
+            <dt>V3</dt><dd>Kata kerja bentuk 3: gone, eaten, studied.</dd>
+            <dt>V-ing</dt><dd>Kata kerja + -ing: going, eating.</dd>
+            <dt>be</dt><dd>am, is, are, was, were, been, being.</dd>
+            <dt>adj</dt><dd>Kata sifat: happy, tired, busy.</dd>
+            <dt>Verbal</dt><dd>Kalimat yang punya kata kerja (She sings).</dd>
+            <dt>Nominal</dt><dd>Kalimat tanpa kata kerja, memakai be (She is happy).</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>16 tenses dalam 4 kelompok waktu</h2>
+        <p class="muted">Setiap kelompok punya empat tense: simple, continuous, perfect, dan perfect continuous.</p>
+        <div class="groups">
+          <a href="#tenses"><b>Present</b><span>Sekarang</span></a>
+          <a href="#tenses"><b>Past</b><span>Masa lalu</span></a>
+          <a href="#tenses"><b>Future</b><span>Masa depan</span></a>
+          <a href="#tenses"><b>Past Future</b><span>"Akan" dilihat dari masa lalu</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= HALAMAN LAIN (diisi oleh js/app.js) ================= -->
+  <div id="v-app" hidden></div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong>UPGRADE MY ENGLISH</strong> · Media belajar 16 tenses dan persiapan TOEFL ITP.<br>Progress belajar tersimpan di browser perangkat ini.</div>
+    <button id="reset" class="linkbtn" type="button">Hapus progress belajar</button>
+  </div>
+</footer>
+
+<nav class="tabbar" aria-label="Menu bawah">
+  <a href="#beranda" data-nav="beranda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg>Beranda</a>
+  <a href="#tenses" data-nav="tenses"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 4.5A1.5 1.5 0 0 1 5.5 3H11v18H5.5A1.5 1.5 0 0 1 4 19.5zM13 3h5.5A1.5 1.5 0 0 1 20 4.5v15a1.5 1.5 0 0 1-1.5 1.5H13z"/></svg>Tenses</a>
+  <a href="#latihan" data-nav="latihan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="m8 9 2 2 4-4M8 16h8"/></svg>Latihan</a>
+  <a href="#toefl" data-nav="toefl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>TOEFL</a>
+</nav>
+
+<script src="js/data-tenses.js"></script>
+<script src="js/data-soal.js"></script>
+<script src="js/data-toefl.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
